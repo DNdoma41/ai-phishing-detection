@@ -1,0 +1,24 @@
+# Data Handling & Speed
+pandas==2.1.4
+numpy
+swifter
+tqdm
+
+# Machine Learning & Stats
+scikit-learn==1.4.2
+imbalanced-learn
+xgboost
+statsmodels
+scipy
+
+# Natural Language Processing (NLP)
+nltk
+textstat
+vaderSentiment
+textblob
+beautifulsoup4
+
+# Visualization
+matplotlib
+seaborn
+wordcloud
