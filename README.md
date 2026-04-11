@@ -69,7 +69,7 @@ Installation
 
 Clone the repository:
 
-git clone https://github.com/yourusername/ai-phishing-detector.git
+git clone https://github.com/DNdoma41/ai-phishing-detection/blob/master/ai_phishing_detector.ipynb
 cd ai-phishing-detector
 
 Install dependencies:
