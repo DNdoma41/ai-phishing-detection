@@ -1,16 +1,6 @@
 AI Phishing Detector
 
 
-
-
-
-
-
-
-
-
-
-
 Overview
 
 AI Phishing Detector is a cybersecurity-focused machine learning project that explores phishing email classification across both AI-generated and human-generated email sources.
@@ -70,6 +60,7 @@ Installation
 Clone the repository:
 
 git clone https://github.com/DNdoma41/ai-phishing-detection/blob/master/ai_phishing_detector.ipynb
+
 cd ai-phishing-detector
 
 Install dependencies:
@@ -79,6 +70,8 @@ pip install -r requirements.txt
 Launch notebook:
 
 jupyter notebook ai_phishing_detector.ipynb
+
+
 Why This Project Matters
 
 Phishing remains one of the most common cyberattack methods. As attackers increasingly use AI-generated language, detecting phishing emails requires more advanced analytical approaches.
